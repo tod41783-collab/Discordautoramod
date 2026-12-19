@@ -1,0 +1,13 @@
+{
+  "name": "freefore-key-random-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.23.2"
+  }
+}
