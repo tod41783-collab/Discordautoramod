@@ -1,0 +1,36 @@
+{
+  "urlSteps": [
+    "https://example.com/step-1",
+    "https://example.com/step-2",
+    "https://example.com/step-3"
+  ],
+  "keys": [
+    {
+      "code": "FF-KEY-123",
+      "game": "Blox Fruits",
+      "usedBy": null,
+      "usedAt": null
+    }
+  ],
+  "accounts": [
+    {
+      "id": "BF-RND-1",
+      "game": "Blox Fruits",
+      "mode": "random",
+      "title": "Acc Blox Fruits Random #1",
+      "details": "user_demo:pass_demo",
+      "price": 0,
+      "claimedBy": null
+    },
+    {
+      "id": "BF-SELL-1",
+      "game": "Blox Fruits",
+      "mode": "sell",
+      "title": "Acc Blox Fruits Godhuman #1",
+      "details": "user_vip:pass_vip",
+      "price": 150000,
+      "claimedBy": null
+    }
+  ],
+  "orders": []
+}
